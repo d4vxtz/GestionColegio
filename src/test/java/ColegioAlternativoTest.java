@@ -50,7 +50,6 @@ public class ColegioAlternativoTest {
         assertTrue(estudianteTest.getDescripcion().contains("Estudiante del curso: Pruebas Automatizadas I"));
     }
 
-    // --- PRUEBA DE INTEGRACIÓN ---
 
     @Test
     public void testListaHeterogeneaYPolimorfismo() {
@@ -64,7 +63,6 @@ public class ColegioAlternativoTest {
         assertTrue(infoProfesor.startsWith("[PROFESOR]"), "El toString de Profesor debe tener el prefijo correcto.");
         assertTrue(infoEstudiante.startsWith("[ESTUDIANTE]"), "El toString de Estudiante debe tener el prefijo correcto.");
         
-        // Esta línea ahora pasará porque el toString generará "$0.00" con punto.
         assertTrue(infoProfesor.contains("Salario Total: $0.00"), "El salario en el toString debe reflejar el estado actual del objeto.");
     }
 }
