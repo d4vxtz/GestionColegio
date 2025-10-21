@@ -3,7 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package Modelo;
-
+import java.util.Locale; 
 /**
  *
  * @author user
@@ -51,6 +51,6 @@ public class Profesor extends Persona {
     @Override
     public String toString() {
         return "[PROFESOR] " + super.toString() + " | Área: " + area + 
-               String.format(" | Salario Total: $%.2f", getSalarioTotal());
+               String.format(Locale.US, " | Salario Total: $%.2f", getSalarioTotal());
     }
 }
