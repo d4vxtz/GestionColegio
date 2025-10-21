@@ -10,4 +10,11 @@ package Vista;
  */
 public class Vista {
     
+    public void mostrarMensaje(String mensaje) {
+        System.out.println(mensaje);
+    }
+    
+    public void mostrarSeparador() {
+        System.out.println("\n============================================\n");
+    }
 }
